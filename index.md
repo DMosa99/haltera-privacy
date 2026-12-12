@@ -5,10 +5,10 @@ lang: en
 
 [Version française](fr/)
 
-*Last updated: 6 November 2026*
+*Last updated: 12 December 2026*
 
 This policy covers Haltera for Android, a strength-training log. It explains what happens to your information when
-you use it. In short: everything stays on your phone.
+you use it. In short: your workouts stay on your phone. Haltera is free and shows ads from Google.
 
 ## What Haltera stores
 
@@ -22,8 +22,25 @@ There is no account and no sign-up. Haltera asks for no name, email address or o
 
 ## What Haltera collects or shares
 
-Nothing. The Android app does not have permission to use the internet, so it cannot send your information anywhere.
-Haltera contains no advertising, no analytics and no third-party tracking, and we never sell or share your data.
+Haltera itself collects nothing: your workouts, plans, settings and voice never leave your phone, and we never sell or
+share them. The app uses the internet only to show ads (below) and to check Google Play for updates.
+
+## Ads
+
+Haltera shows a banner ad on some screens, never during a workout. The ads come from Google AdMob. To show ads, measure
+them and prevent fraud, Google's ads software in the app collects and shares with Google:
+
+- your IP address, used to estimate your general location;
+- how you interact with ads and the app (such as app launches and taps on ads);
+- diagnostic information (such as crashes and how long the app takes to start);
+- device identifiers, such as your phone's advertising ID.
+
+This data is encrypted in transit. Google handles it under its own policy: https://policies.google.com/technologies/ads.
+You can reset or delete your advertising ID in your phone's settings (Settings > Privacy > Ads, or Google > Ads).
+
+Where the law requires it (such as in the United Kingdom and Switzerland), Haltera shows Google's consent form the first
+time you open it, and you can choose whether ads may be personalised. You can change your answer at any time in
+Settings > Privacy options.
 
 ## Microphone and voice commands
 

@@ -6,10 +6,11 @@ permalink: /fr/
 
 [English version](../)
 
-*Dernière mise à jour : 6 novembre 2026*
+*Dernière mise à jour : 12 décembre 2026*
 
 Cette politique concerne Haltera pour Android, un carnet de musculation. Elle explique ce que deviennent vos informations
-quand vous l'utilisez. En bref : tout reste sur votre téléphone.
+quand vous l'utilisez. En bref : vos séances restent sur votre téléphone. Haltera est gratuit et affiche des publicités
+de Google.
 
 ## Ce qu'Haltera enregistre
 
@@ -23,9 +24,29 @@ Il n'y a ni compte ni inscription. Haltera ne demande ni nom, ni adresse e-mail,
 
 ## Ce qu'Haltera collecte ou partage
 
-Rien. L'application Android n'a pas l'autorisation d'utiliser Internet : elle ne peut envoyer vos informations nulle
-part. Haltera ne contient ni publicité, ni statistiques d'usage, ni traceur tiers, et nous ne vendons ni ne partageons
-jamais vos données.
+Haltera lui-même ne collecte rien : vos séances, programmes, réglages et votre voix ne quittent jamais votre téléphone,
+et nous ne les vendons ni ne les partageons jamais. L'application n'utilise Internet que pour afficher des publicités
+(ci-dessous) et vérifier les mises à jour sur Google Play.
+
+## Publicité
+
+Haltera affiche une bannière publicitaire sur certains écrans, jamais pendant une séance. Les publicités viennent de
+Google AdMob. Pour afficher les publicités, les mesurer et éviter la fraude, le logiciel publicitaire de Google intégré à
+l'application collecte et partage avec Google :
+
+- votre adresse IP, qui sert à estimer votre position approximative ;
+- vos interactions avec les publicités et l'application (comme les ouvertures de l'application et les appuis sur une
+  publicité) ;
+- des informations de diagnostic (comme les plantages et le temps de démarrage de l'application) ;
+- des identifiants de l'appareil, comme l'identifiant publicitaire de votre téléphone.
+
+Ces données sont chiffrées pendant leur transfert. Google les traite selon sa propre politique :
+https://policies.google.com/technologies/ads?hl=fr. Vous pouvez réinitialiser ou supprimer votre identifiant
+publicitaire dans les réglages de votre téléphone (Paramètres > Confidentialité > Annonces, ou Google > Annonces).
+
+Là où la loi l'exige (comme au Royaume-Uni et en Suisse), Haltera affiche le formulaire de consentement de Google à la
+première ouverture, et vous pouvez choisir si les publicités peuvent être personnalisées. Vous pouvez changer d'avis à
+tout moment dans Réglages > Options de confidentialité.
 
 ## Micro et commandes vocales
 
