@@ -26,7 +26,8 @@ Il n'y a ni compte ni inscription. Haltera ne demande ni nom, ni adresse e-mail,
 
 Haltera lui-même ne collecte rien : vos séances, programmes, réglages et votre voix ne quittent jamais votre téléphone,
 et nous ne les vendons ni ne les partageons jamais. L'application n'utilise Internet que pour afficher des publicités
-(ci-dessous) et vérifier les mises à jour sur Google Play.
+(ci-dessous), vérifier les mises à jour sur Google Play et, la première fois que vous activez les commandes vocales,
+télécharger le modèle vocal depuis Google Play.
 
 ## Publicité
 

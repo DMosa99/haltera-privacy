@@ -23,7 +23,8 @@ There is no account and no sign-up. Haltera asks for no name, email address or o
 ## What Haltera collects or shares
 
 Haltera itself collects nothing: your workouts, plans, settings and voice never leave your phone, and we never sell or
-share them. The app uses the internet only to show ads (below) and to check Google Play for updates.
+share them. The app uses the internet only to show ads (below), to check Google Play for updates and, the first time you turn on
+voice commands, to download the speech model from Google Play.
 
 ## Ads
 
